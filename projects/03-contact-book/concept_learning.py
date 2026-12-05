@@ -1,29 +1,18 @@
-#I am still learning the concept
-
-
-contact1 = {
+contact = {
     "name": "Karan Khokhar",
     "phone": "99119xxxxx",
-    "email": "blabla@balbal.com"
+    "email": "example@email.com",
+    "address": "Bajra, Jalandhar, Punjab, India, Earth, Solar System, Milky Way, Universe"
 }
 
-contact2 = {
-    "name": "person1",
-    "phone": "mobile1",
-    "email": "email1"
-}
 
-contact3 = {
-    "name": "person2",
-    "phone": "mobile2",
-    "email": "email2"
-}
+print(contact,"\nthis is the entire contact dictionary")
 
-contacts = [contact1,contact2,contact3]
+print(contact.get("name", "Unknown"))
+print(contact.get("age", "Not provided"))
+print(contact.get("address", "Not provided"))
 
-contact1.update({"name": "person1"})
-contact1.update({"email": "email1"})
-del contact1["phone"]   
-print(contact1)
-for x in contacts:
-    print(x["phone"])
+contact["age"] = input("please enter your age:")
+
+print(contact)
+print("\nDictrionary after adding age")
