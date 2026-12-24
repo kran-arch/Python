@@ -18,6 +18,7 @@ Rather than relying solely on tutorials and theory, I learn by building, experim
 
 | # | Project | Concepts |
 |---|---|---|
+| 00 | [Its just whatever](projects/00-Some-Random-Codes/) | Random, Whatever, I dont know |
 | 01 | [Number Analyzer](projects/01-number-analyzer/) | Variables, input, conditionals, functions, loops, exceptions |
 | 02 | [Number Guessing Game](projects/02-number-guessing-game/) | Modules, random numbers, loops, conditionals, input validation, exceptions |
 
