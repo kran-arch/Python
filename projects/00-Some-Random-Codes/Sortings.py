@@ -20,8 +20,9 @@ def selection_sort(arr):
         arr[min_index] = arr[i]
         arr[i] = temp
 
-    return arr        
+    return arr 
 
+#Insertion Sort
 def insertion_sort(arr):
     for i in range (1,len(arr)):
         key = arr[i]
@@ -35,6 +36,18 @@ def insertion_sort(arr):
 
 sel_sort = selection_sort(arr)
 ins_sort = insertion_sort(arr)
-print(f"The sorted array is {ins_sort}")    
+print(f"Which sorting do you want to perform: ")
+print(f"Please select on of these:")
+print("--> Selecion Sort [1]")
+print("--> Insertion sort [2]")
+choice = int(input("Your Choice: "))
+
+if (choice == 1 ):
+    print(f"The sorted array using Selection sort is: {sel_sort}")
+elif(choice == 2):
+    print(f"The sorted array using Insertion sort is: {ins_sort}")
+
+
+
 
 
